@@ -1,0 +1,572 @@
+{
+  "skills": {
+    "python": {
+      "category": "programming",
+      "domains": ["technology", "data", "finance"],
+      "level": "core"
+    },
+    "sql": {
+      "category": "database",
+      "domains": ["technology", "data", "finance", "product"],
+      "level": "core"
+    },
+    "excel": {
+      "category": "analysis",
+      "domains": ["finance", "business", "consulting", "operations", "data"],
+      "level": "core"
+    },
+    "power bi": {
+      "category": "visualization",
+      "domains": ["data", "business", "finance"],
+      "level": "secondary"
+    },
+    "machine learning": {
+      "category": "ai",
+      "domains": ["technology", "data", "research"],
+      "level": "core"
+    },
+    "financial modeling": {
+      "category": "finance",
+      "domains": ["finance"],
+      "level": "core"
+    },
+    "figma": {
+      "category": "design",
+      "domains": ["design", "product"],
+      "level": "core"
+    },
+    "seo": {
+      "category": "marketing",
+      "domains": ["marketing"],
+      "level": "core"
+    },
+    "user research": {
+      "category": "product_design",
+      "domains": ["design", "product"],
+      "level": "secondary"
+    },
+    "a/b testing": {
+      "category": "product_analytics",
+      "domains": ["product", "marketing", "data"],
+      "level": "secondary"
+    },
+
+    "c": {
+      "category": "programming",
+      "domains": ["technology"],
+      "level": "secondary"
+    },
+    "c++": {
+      "category": "programming",
+      "domains": ["technology"],
+      "level": "secondary"
+    },
+    "java": {
+      "category": "programming",
+      "domains": ["technology"],
+      "level": "core"
+    },
+    "javascript": {
+      "category": "programming",
+      "domains": ["technology", "product", "design"],
+      "level": "core"
+    },
+    "typescript": {
+      "category": "programming",
+      "domains": ["technology", "product"],
+      "level": "secondary"
+    },
+    "r": {
+      "category": "programming",
+      "domains": ["data", "research", "finance"],
+      "level": "secondary"
+    },
+    "matlab": {
+      "category": "programming",
+      "domains": ["research", "engineering", "finance"],
+      "level": "secondary"
+    },
+    "html": {
+      "category": "web",
+      "domains": ["technology", "design", "marketing"],
+      "level": "secondary"
+    },
+    "css": {
+      "category": "web",
+      "domains": ["technology", "design", "marketing"],
+      "level": "secondary"
+    },
+    "react": {
+      "category": "development",
+      "domains": ["technology", "product"],
+      "level": "secondary"
+    },
+    "node.js": {
+      "category": "development",
+      "domains": ["technology"],
+      "level": "secondary"
+    },
+    "flask": {
+      "category": "development",
+      "domains": ["technology", "data"],
+      "level": "secondary"
+    },
+    "fastapi": {
+      "category": "development",
+      "domains": ["technology", "data"],
+      "level": "secondary"
+    },
+    "streamlit": {
+      "category": "development",
+      "domains": ["technology", "data"],
+      "level": "secondary"
+    },
+    "django": {
+      "category": "development",
+      "domains": ["technology"],
+      "level": "secondary"
+    },
+
+    "pandas": {
+      "category": "data",
+      "domains": ["data", "technology", "research", "finance"],
+      "level": "core"
+    },
+    "numpy": {
+      "category": "data",
+      "domains": ["data", "technology", "research", "finance"],
+      "level": "core"
+    },
+    "scikit-learn": {
+      "category": "ai",
+      "domains": ["data", "technology", "research"],
+      "level": "core"
+    },
+    "tensorflow": {
+      "category": "ai",
+      "domains": ["data", "technology", "research"],
+      "level": "secondary"
+    },
+    "keras": {
+      "category": "ai",
+      "domains": ["data", "technology", "research"],
+      "level": "secondary"
+    },
+    "pytorch": {
+      "category": "ai",
+      "domains": ["data", "technology", "research"],
+      "level": "secondary"
+    },
+    "computer vision": {
+      "category": "ai",
+      "domains": ["technology", "research", "data"],
+      "level": "secondary"
+    },
+    "natural language processing": {
+      "category": "ai",
+      "domains": ["technology", "data", "research"],
+      "level": "secondary"
+    },
+    "deep learning": {
+      "category": "ai",
+      "domains": ["technology", "data", "research"],
+      "level": "secondary"
+    },
+    "feature engineering": {
+      "category": "ai",
+      "domains": ["data", "technology", "research"],
+      "level": "core"
+    },
+    "model evaluation": {
+      "category": "ai",
+      "domains": ["data", "technology", "research"],
+      "level": "secondary"
+    },
+    "cross validation": {
+      "category": "ai",
+      "domains": ["data", "technology", "research"],
+      "level": "secondary"
+    },
+    "gridsearchcv": {
+      "category": "ai",
+      "domains": ["data", "technology", "research"],
+      "level": "secondary"
+    },
+    "time series analysis": {
+      "category": "data",
+      "domains": ["data", "finance", "research"],
+      "level": "secondary"
+    },
+    "data cleaning": {
+      "category": "data",
+      "domains": ["data", "finance", "business", "operations"],
+      "level": "core"
+    },
+    "data preprocessing": {
+      "category": "data",
+      "domains": ["data", "technology", "research"],
+      "level": "core"
+    },
+    "data analysis": {
+      "category": "analysis",
+      "domains": ["data", "finance", "business", "operations"],
+      "level": "core"
+    },
+    "exploratory data analysis": {
+      "category": "analysis",
+      "domains": ["data", "finance", "business", "research"],
+      "level": "core"
+    },
+    "data visualization": {
+      "category": "visualization",
+      "domains": ["data", "business", "finance", "product"],
+      "level": "core"
+    },
+    "dashboarding": {
+      "category": "visualization",
+      "domains": ["data", "business", "finance", "product"],
+      "level": "secondary"
+    },
+
+    "matplotlib": {
+      "category": "visualization",
+      "domains": ["data", "research", "finance"],
+      "level": "secondary"
+    },
+    "seaborn": {
+      "category": "visualization",
+      "domains": ["data", "research"],
+      "level": "secondary"
+    },
+    "plotly": {
+      "category": "visualization",
+      "domains": ["data", "business", "product"],
+      "level": "secondary"
+    },
+    "tableau": {
+      "category": "visualization",
+      "domains": ["data", "business", "finance"],
+      "level": "secondary"
+    },
+    "looker": {
+      "category": "visualization",
+      "domains": ["data", "business", "product"],
+      "level": "secondary"
+    },
+
+    "statistics": {
+      "category": "statistics",
+      "domains": ["data", "finance", "research", "business"],
+      "level": "core"
+    },
+    "descriptive statistics": {
+      "category": "statistics",
+      "domains": ["data", "finance", "business"],
+      "level": "secondary"
+    },
+    "inferential statistics": {
+      "category": "statistics",
+      "domains": ["data", "finance", "research"],
+      "level": "secondary"
+    },
+    "hypothesis testing": {
+      "category": "statistics",
+      "domains": ["data", "finance", "research", "product"],
+      "level": "secondary"
+    },
+    "probability": {
+      "category": "statistics",
+      "domains": ["data", "finance", "research"],
+      "level": "secondary"
+    },
+    "regression analysis": {
+      "category": "statistics",
+      "domains": ["data", "finance", "research"],
+      "level": "secondary"
+    },
+
+    "mysql": {
+      "category": "database",
+      "domains": ["technology", "data", "finance"],
+      "level": "secondary"
+    },
+    "postgresql": {
+      "category": "database",
+      "domains": ["technology", "data", "product"],
+      "level": "secondary"
+    },
+    "mongodb": {
+      "category": "database",
+      "domains": ["technology", "product"],
+      "level": "secondary"
+    },
+    "database management": {
+      "category": "database",
+      "domains": ["technology", "data", "business"],
+      "level": "secondary"
+    },
+
+    "git": {
+      "category": "tools",
+      "domains": ["technology", "data", "product"],
+      "level": "core"
+    },
+    "github": {
+      "category": "tools",
+      "domains": ["technology", "data", "product"],
+      "level": "core"
+    },
+    "jupyter notebook": {
+      "category": "tools",
+      "domains": ["data", "research", "finance"],
+      "level": "secondary"
+    },
+    "google colab": {
+      "category": "tools",
+      "domains": ["data", "research"],
+      "level": "secondary"
+    },
+    "visual studio code": {
+      "category": "tools",
+      "domains": ["technology", "data", "product"],
+      "level": "secondary"
+    },
+    "docker": {
+      "category": "tools",
+      "domains": ["technology", "data"],
+      "level": "secondary"
+    },
+    "aws": {
+      "category": "cloud",
+      "domains": ["technology", "data", "product"],
+      "level": "secondary"
+    },
+    "azure": {
+      "category": "cloud",
+      "domains": ["technology", "data", "business"],
+      "level": "secondary"
+    },
+    "google cloud": {
+      "category": "cloud",
+      "domains": ["technology", "data"],
+      "level": "secondary"
+    },
+    "linux": {
+      "category": "tools",
+      "domains": ["technology", "data"],
+      "level": "secondary"
+    },
+
+    "accounting": {
+      "category": "finance",
+      "domains": ["finance", "business"],
+      "level": "core"
+    },
+    "valuation": {
+      "category": "finance",
+      "domains": ["finance", "consulting"],
+      "level": "secondary"
+    },
+    "financial analysis": {
+      "category": "finance",
+      "domains": ["finance", "business", "consulting"],
+      "level": "core"
+    },
+    "budgeting": {
+      "category": "finance",
+      "domains": ["finance", "operations", "business"],
+      "level": "secondary"
+    },
+    "forecasting": {
+      "category": "finance",
+      "domains": ["finance", "business", "operations"],
+      "level": "secondary"
+    },
+    "risk analysis": {
+      "category": "finance",
+      "domains": ["finance", "consulting", "business"],
+      "level": "secondary"
+    },
+    "equity research": {
+      "category": "finance",
+      "domains": ["finance"],
+      "level": "secondary"
+    },
+    "portfolio management": {
+      "category": "finance",
+      "domains": ["finance"],
+      "level": "secondary"
+    },
+
+    "product strategy": {
+      "category": "product",
+      "domains": ["product", "business"],
+      "level": "core"
+    },
+    "roadmapping": {
+      "category": "product",
+      "domains": ["product"],
+      "level": "core"
+    },
+    "market research": {
+      "category": "business",
+      "domains": ["business", "product", "marketing", "consulting"],
+      "level": "core"
+    },
+    "stakeholder management": {
+      "category": "product",
+      "domains": ["product", "business", "consulting"],
+      "level": "secondary"
+    },
+    "product analytics": {
+      "category": "product_analytics",
+      "domains": ["product", "data"],
+      "level": "secondary"
+    },
+    "business analysis": {
+      "category": "business",
+      "domains": ["business", "consulting", "operations"],
+      "level": "core"
+    },
+    "requirement gathering": {
+      "category": "business",
+      "domains": ["business", "product", "consulting"],
+      "level": "secondary"
+    },
+
+    "wireframing": {
+      "category": "design",
+      "domains": ["design", "product"],
+      "level": "secondary"
+    },
+    "prototyping": {
+      "category": "design",
+      "domains": ["design", "product"],
+      "level": "secondary"
+    },
+    "design systems": {
+      "category": "design",
+      "domains": ["design", "product"],
+      "level": "secondary"
+    },
+    "ux design": {
+      "category": "design",
+      "domains": ["design", "product"],
+      "level": "core"
+    },
+    "ui design": {
+      "category": "design",
+      "domains": ["design", "product"],
+      "level": "core"
+    },
+    "adobe photoshop": {
+      "category": "design",
+      "domains": ["design", "marketing"],
+      "level": "secondary"
+    },
+    "illustrator": {
+      "category": "design",
+      "domains": ["design", "marketing"],
+      "level": "secondary"
+    },
+
+    "content strategy": {
+      "category": "marketing",
+      "domains": ["marketing", "product"],
+      "level": "secondary"
+    },
+    "social media marketing": {
+      "category": "marketing",
+      "domains": ["marketing"],
+      "level": "core"
+    },
+    "google analytics": {
+      "category": "marketing",
+      "domains": ["marketing", "product", "business"],
+      "level": "secondary"
+    },
+    "email marketing": {
+      "category": "marketing",
+      "domains": ["marketing"],
+      "level": "secondary"
+    },
+    "performance marketing": {
+      "category": "marketing",
+      "domains": ["marketing"],
+      "level": "secondary"
+    },
+    "branding": {
+      "category": "marketing",
+      "domains": ["marketing", "business"],
+      "level": "secondary"
+    },
+    "copywriting": {
+      "category": "marketing",
+      "domains": ["marketing"],
+      "level": "secondary"
+    },
+
+    "communication": {
+      "category": "soft_skills",
+      "domains": ["business", "consulting", "product", "marketing", "operations"],
+      "level": "core"
+    },
+    "presentation": {
+      "category": "soft_skills",
+      "domains": ["business", "consulting", "product", "marketing", "finance"],
+      "level": "secondary"
+    },
+    "problem solving": {
+      "category": "soft_skills",
+      "domains": ["technology", "business", "consulting", "operations"],
+      "level": "core"
+    },
+    "leadership": {
+      "category": "soft_skills",
+      "domains": ["business", "consulting", "product", "operations"],
+      "level": "secondary"
+    },
+    "teamwork": {
+      "category": "soft_skills",
+      "domains": ["technology", "business", "design", "marketing"],
+      "level": "core"
+    },
+
+    "supply chain management": {
+      "category": "operations",
+      "domains": ["operations", "business"],
+      "level": "secondary"
+    },
+    "process improvement": {
+      "category": "operations",
+      "domains": ["operations", "business", "consulting"],
+      "level": "secondary"
+    },
+    "project management": {
+      "category": "operations",
+      "domains": ["operations", "business", "product", "consulting"],
+      "level": "secondary"
+    },
+    "jira": {
+      "category": "tools",
+      "domains": ["product", "operations", "technology"],
+      "level": "secondary"
+    },
+
+    "research methodology": {
+      "category": "research",
+      "domains": ["research", "data", "academia"],
+      "level": "secondary"
+    },
+    "literature review": {
+      "category": "research",
+      "domains": ["research", "academia"],
+      "level": "secondary"
+    },
+    "experimental design": {
+      "category": "research",
+      "domains": ["research", "data"],
+      "level": "secondary"
+    }
+  }
+}

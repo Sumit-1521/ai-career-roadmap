@@ -1,0 +1,840 @@
+{
+  "resources": {
+    "python": [
+      {
+        "title": "Python Official Tutorial",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://docs.python.org/3/tutorial/index.html"
+      },
+      {
+        "title": "Python for Beginners",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.python.org/about/gettingstarted/"
+      },
+      {
+        "title": "Python Beginner's Guide",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://wiki.python.org/moin/BeginnersGuide"
+      },
+      {
+        "title": "freeCodeCamp Python Course",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=freecodecamp+python+full+course"
+      }
+    ],
+
+    "sql": [
+      {
+        "title": "SQLBolt",
+        "type": "practice",
+        "level": "beginner",
+        "url": "https://sqlbolt.com/"
+      },
+      {
+        "title": "Mode SQL Tutorial",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://mode.com/sql-tutorial/"
+      },
+      {
+        "title": "SQL Practice on HackerRank",
+        "type": "practice",
+        "level": "beginner",
+        "url": "https://www.hackerrank.com/domains/sql"
+      },
+      {
+        "title": "Alex The Analyst SQL Tutorials",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/@AlexTheAnalyst"
+      }
+    ],
+
+    "excel": [
+      {
+        "title": "Microsoft Excel Help & Learning",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://support.microsoft.com/excel"
+      },
+      {
+        "title": "Kevin Stratvert Excel Tutorials",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/channel/UCfJT_eYDTmDE-ovKaxVE1ig"
+      },
+      {
+        "title": "Alex The Analyst Excel Tutorials",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/@AlexTheAnalyst"
+      }
+    ],
+
+    "power bi": [
+      {
+        "title": "Microsoft Learn Power BI Training",
+        "type": "course",
+        "level": "beginner",
+        "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi"
+      },
+      {
+        "title": "Get Started Building with Power BI",
+        "type": "course",
+        "level": "beginner",
+        "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/"
+      },
+      {
+        "title": "Power BI Documentation",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://learn.microsoft.com/en-us/power-bi/"
+      },
+      {
+        "title": "Guy in a Cube",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/guyinacube"
+      },
+      {
+        "title": "Kevin Stratvert Power BI Tutorials",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/playlist?list=PLlKpQrBME6xIAUqcPjFRPsMQJhgXdJVxe"
+      }
+    ],
+
+    "machine learning": [
+      {
+        "title": "Machine Learning Specialization",
+        "type": "course",
+        "level": "beginner",
+        "url": "https://www.coursera.org/specializations/machine-learning-introduction"
+      },
+      {
+        "title": "DeepLearning.AI Machine Learning Specialization",
+        "type": "course",
+        "level": "beginner",
+        "url": "https://www.deeplearning.ai/courses/machine-learning-specialization/"
+      },
+      {
+        "title": "StatQuest",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/c/joshstarmer"
+      },
+      {
+        "title": "Kaggle Learn Intro to Machine Learning",
+        "type": "practice",
+        "level": "beginner",
+        "url": "https://www.kaggle.com/learn/intro-to-machine-learning"
+      }
+    ],
+
+    "deep learning": [
+      {
+        "title": "Deep Learning Specialization",
+        "type": "course",
+        "level": "intermediate",
+        "url": "https://www.coursera.org/specializations/deep-learning"
+      },
+      {
+        "title": "DeepLearning.AI Courses",
+        "type": "course",
+        "level": "intermediate",
+        "url": "https://www.deeplearning.ai/courses/"
+      },
+      {
+        "title": "StatQuest Neural Networks Videos",
+        "type": "youtube",
+        "level": "intermediate",
+        "url": "https://statquest.org/"
+      }
+    ],
+
+    "scikit-learn": [
+      {
+        "title": "scikit-learn User Guide",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://scikit-learn.org/stable/user_guide.html"
+      },
+      {
+        "title": "scikit-learn Tutorials",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://scikit-learn.org/stable/tutorial/index.html"
+      },
+      {
+        "title": "freeCodeCamp scikit-learn search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=freecodecamp+scikit+learn"
+      }
+    ],
+
+    "tensorflow": [
+      {
+        "title": "TensorFlow Tutorials",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.tensorflow.org/tutorials"
+      },
+      {
+        "title": "TensorFlow Guide",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.tensorflow.org/guide"
+      },
+      {
+        "title": "TensorFlow YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=tensorflow+tutorial+beginner"
+      }
+    ],
+
+    "keras": [
+      {
+        "title": "Keras Documentation",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://keras.io/"
+      },
+      {
+        "title": "Keras Getting Started",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://keras.io/getting_started/"
+      },
+      {
+        "title": "Keras YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=keras+tutorial+beginner"
+      }
+    ],
+
+    "statistics": [
+      {
+        "title": "Khan Academy Statistics and Probability",
+        "type": "course",
+        "level": "beginner",
+        "url": "https://www.khanacademy.org/math/statistics-probability"
+      },
+      {
+        "title": "StatQuest with Josh Starmer",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/c/joshstarmer"
+      },
+      {
+        "title": "StatQuest Website",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://statquest.org/"
+      }
+    ],
+
+    "hypothesis testing": [
+      {
+        "title": "StatQuest Hypothesis Testing Resources",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/c/joshstarmer"
+      },
+      {
+        "title": "Khan Academy Statistics",
+        "type": "course",
+        "level": "beginner",
+        "url": "https://www.khanacademy.org/math/statistics-probability"
+      }
+    ],
+
+    "pandas": [
+      {
+        "title": "pandas User Guide",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://pandas.pydata.org/docs/user_guide/index.html"
+      },
+      {
+        "title": "pandas Getting Started",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://pandas.pydata.org/docs/getting_started/index.html"
+      },
+      {
+        "title": "Alex The Analyst",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/@AlexTheAnalyst"
+      }
+    ],
+
+    "numpy": [
+      {
+        "title": "NumPy User Guide",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://numpy.org/doc/stable/user/"
+      },
+      {
+        "title": "NumPy Quickstart",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://numpy.org/doc/stable/user/quickstart.html"
+      },
+      {
+        "title": "NumPy YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=numpy+tutorial+beginner"
+      }
+    ],
+
+    "exploratory data analysis": [
+      {
+        "title": "Kaggle Data Cleaning",
+        "type": "practice",
+        "level": "beginner",
+        "url": "https://www.kaggle.com/learn/data-cleaning"
+      },
+      {
+        "title": "Alex The Analyst",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/@AlexTheAnalyst"
+      },
+      {
+        "title": "pandas User Guide",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://pandas.pydata.org/docs/user_guide/index.html"
+      }
+    ],
+
+    "data cleaning": [
+      {
+        "title": "Kaggle Data Cleaning",
+        "type": "practice",
+        "level": "beginner",
+        "url": "https://www.kaggle.com/learn/data-cleaning"
+      },
+      {
+        "title": "Alex The Analyst Data Cleaning Content",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/@AlexTheAnalyst"
+      }
+    ],
+
+    "data visualization": [
+      {
+        "title": "Plotly Python Documentation",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://plotly.com/python/"
+      },
+      {
+        "title": "Matplotlib Tutorials",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://matplotlib.org/stable/tutorials/index.html"
+      },
+      {
+        "title": "Seaborn Tutorials",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://seaborn.pydata.org/tutorial.html"
+      }
+    ],
+
+    "matplotlib": [
+      {
+        "title": "Matplotlib Tutorials",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://matplotlib.org/stable/tutorials/index.html"
+      },
+      {
+        "title": "Matplotlib YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=matplotlib+tutorial+beginner"
+      }
+    ],
+
+    "seaborn": [
+      {
+        "title": "Seaborn Tutorial",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://seaborn.pydata.org/tutorial.html"
+      },
+      {
+        "title": "Seaborn YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=seaborn+tutorial+beginner"
+      }
+    ],
+
+    "plotly": [
+      {
+        "title": "Plotly Python Documentation",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://plotly.com/python/"
+      },
+      {
+        "title": "Plotly Fundamentals",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://plotly.com/python/getting-started/"
+      }
+    ],
+
+    "git": [
+      {
+        "title": "Git Documentation",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://git-scm.com/doc"
+      },
+      {
+        "title": "GitHub Skills",
+        "type": "practice",
+        "level": "beginner",
+        "url": "https://skills.github.com/"
+      },
+      {
+        "title": "freeCodeCamp Git and GitHub Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=freecodecamp+git+github+course"
+      }
+    ],
+
+    "github": [
+      {
+        "title": "GitHub Skills",
+        "type": "practice",
+        "level": "beginner",
+        "url": "https://skills.github.com/"
+      },
+      {
+        "title": "GitHub Docs",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://docs.github.com/"
+      }
+    ],
+
+    "flask": [
+      {
+        "title": "Flask Documentation",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://flask.palletsprojects.com/"
+      },
+      {
+        "title": "Flask Mega-Tutorial",
+        "type": "documentation",
+        "level": "intermediate",
+        "url": "https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world"
+      },
+      {
+        "title": "Flask YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=flask+tutorial+beginner"
+      }
+    ],
+
+    "fastapi": [
+      {
+        "title": "FastAPI Documentation",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://fastapi.tiangolo.com/"
+      },
+      {
+        "title": "FastAPI YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=fastapi+tutorial+beginner"
+      }
+    ],
+
+    "streamlit": [
+      {
+        "title": "Streamlit Documentation",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://docs.streamlit.io/"
+      },
+      {
+        "title": "Streamlit API Reference",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://docs.streamlit.io/develop/api-reference"
+      },
+      {
+        "title": "Streamlit YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=streamlit+tutorial+beginner"
+      }
+    ],
+
+    "financial modeling": [
+      {
+        "title": "CFI Financial Modeling Basics",
+        "type": "course",
+        "level": "beginner",
+        "url": "https://corporatefinanceinstitute.com/"
+      },
+      {
+        "title": "Financial Modeling YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=financial+modeling+tutorial+beginner"
+      }
+    ],
+
+    "financial analysis": [
+      {
+        "title": "CFI Finance Courses",
+        "type": "course",
+        "level": "beginner",
+        "url": "https://corporatefinanceinstitute.com/"
+      },
+      {
+        "title": "Financial Analysis YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=financial+analysis+tutorial"
+      }
+    ],
+
+    "accounting": [
+      {
+        "title": "AccountingCoach",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.accountingcoach.com/"
+      },
+      {
+        "title": "Accounting YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=accounting+basics+beginner"
+      }
+    ],
+
+    "valuation": [
+      {
+        "title": "CFI Valuation Resources",
+        "type": "course",
+        "level": "intermediate",
+        "url": "https://corporatefinanceinstitute.com/"
+      },
+      {
+        "title": "Valuation YouTube Search",
+        "type": "youtube",
+        "level": "intermediate",
+        "url": "https://www.youtube.com/results?search_query=valuation+finance+tutorial"
+      }
+    ],
+
+    "product strategy": [
+      {
+        "title": "Product School Resources",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://productschool.com/blog"
+      },
+      {
+        "title": "Product Strategy YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=product+strategy+tutorial"
+      }
+    ],
+
+    "roadmapping": [
+      {
+        "title": "Atlassian Product Roadmap Guide",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.atlassian.com/agile/product-management/product-roadmaps"
+      },
+      {
+        "title": "Roadmapping YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=product+roadmapping+tutorial"
+      }
+    ],
+
+    "user research": [
+      {
+        "title": "Figma Design Basics",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.figma.com/resource-library/design-basics/"
+      },
+      {
+        "title": "Figma Learn",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://help.figma.com/hc/en-us"
+      },
+      {
+        "title": "UX Research YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=ux+research+tutorial"
+      }
+    ],
+
+    "figma": [
+      {
+        "title": "Figma Learn",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://help.figma.com/hc/en-us"
+      },
+      {
+        "title": "Figma Design Basics",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.figma.com/resource-library/design-basics/"
+      },
+      {
+        "title": "Figma YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=figma+tutorial+beginner"
+      }
+    ],
+
+    "wireframing": [
+      {
+        "title": "Figma Design Basics",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.figma.com/resource-library/design-basics/"
+      },
+      {
+        "title": "Wireframing YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=wireframing+tutorial"
+      }
+    ],
+
+    "prototyping": [
+      {
+        "title": "Figma Learn",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://help.figma.com/hc/en-us"
+      },
+      {
+        "title": "Prototyping YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=figma+prototyping+tutorial"
+      }
+    ],
+
+    "ux design": [
+      {
+        "title": "Figma Learn",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://help.figma.com/hc/en-us"
+      },
+      {
+        "title": "Figma Design Basics",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.figma.com/resource-library/design-basics/"
+      },
+      {
+        "title": "UX Design YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=ux+design+tutorial+beginner"
+      }
+    ],
+
+    "ui design": [
+      {
+        "title": "Figma Learn",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://help.figma.com/hc/en-us"
+      },
+      {
+        "title": "UI Design YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=ui+design+tutorial+beginner"
+      }
+    ],
+
+    "seo": [
+      {
+        "title": "Google SEO Starter Guide",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      {
+        "title": "Google Search Central Documentation",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://developers.google.com/search/docs"
+      },
+      {
+        "title": "Google Search Central",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://developers.google.com/search"
+      },
+      {
+        "title": "Google Search Console",
+        "type": "tool",
+        "level": "beginner",
+        "url": "https://search.google.com/search-console/about"
+      }
+    ],
+
+    "google analytics": [
+      {
+        "title": "Google Analytics Help Center",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://support.google.com/analytics"
+      },
+      {
+        "title": "Google Analytics YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=google+analytics+tutorial"
+      }
+    ],
+
+    "content strategy": [
+      {
+        "title": "HubSpot Content Strategy Resources",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://blog.hubspot.com/marketing"
+      },
+      {
+        "title": "Content Strategy YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=content+strategy+tutorial"
+      }
+    ],
+
+    "social media marketing": [
+      {
+        "title": "Meta Blueprint",
+        "type": "course",
+        "level": "beginner",
+        "url": "https://www.facebook.com/business/learn"
+      },
+      {
+        "title": "Social Media Marketing YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=social+media+marketing+tutorial"
+      }
+    ],
+
+    "market research": [
+      {
+        "title": "Qualtrics XM Basecamp Research Resources",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.qualtrics.com/experience-management/research/"
+      },
+      {
+        "title": "Market Research YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=market+research+tutorial"
+      }
+    ],
+
+    "communication": [
+      {
+        "title": "Toastmasters Resources",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.toastmasters.org/resources"
+      },
+      {
+        "title": "Communication Skills YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=communication+skills+tutorial"
+      }
+    ],
+
+    "presentation": [
+      {
+        "title": "Microsoft PowerPoint Help",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://support.microsoft.com/powerpoint"
+      },
+      {
+        "title": "Presentation Skills YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=presentation+skills+tutorial"
+      }
+    ],
+
+    "project management": [
+      {
+        "title": "Atlassian Project Management Guide",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://www.atlassian.com/work-management/project-management"
+      },
+      {
+        "title": "Project Management YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=project+management+tutorial"
+      }
+    ],
+
+    "jira": [
+      {
+        "title": "Atlassian Jira Documentation",
+        "type": "documentation",
+        "level": "beginner",
+        "url": "https://support.atlassian.com/jira-software-cloud/"
+      },
+      {
+        "title": "Jira YouTube Search",
+        "type": "youtube",
+        "level": "beginner",
+        "url": "https://www.youtube.com/results?search_query=jira+tutorial+beginner"
+      }
+    ]
+  }
+}

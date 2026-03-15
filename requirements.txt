@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+scikit-learn
+pdfplumber
+pymupdf
+nltk
+plotly
+requests
+python-dotenv
+fastapi
+uvicorn
+jinja2
+python-multipart

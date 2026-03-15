@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Career Intelligence Platform</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo-wrap">
+            <div class="logo-badge">AI</div>
+            <div>
+                <div class="logo-title">AI Career Intelligence</div>
+                <div class="logo-subtitle">Upload resume. Discover paths. Build roadmap.</div>
+            </div>
+        </div>
+
+        <div class="nav-right">
+            <div class="guest-pill">Guest Mode</div>
+        </div>
+    </header>
+
+    <main class="page">
+        <section class="hero card">
+            <div class="hero-left">
+                <div class="hero-kicker">Career Discovery Platform</div>
+                <h1>Turn your resume into a career roadmap.</h1>
+                <p>
+                    Upload your resume to extract skills, discover matching roles,
+                    identify gaps, and generate a personalized learning plan.
+                </p>
+
+                <form id="uploadForm" class="upload-box">
+                    <input type="file" id="resume" name="resume" accept=".pdf" required />
+                    <button type="submit" class="primary-btn" id="uploadBtn">Upload & Analyze</button>
+                </form>
+
+                <div id="uploadStatus" class="status-box info">Upload a resume to begin.</div>
+            </div>
+
+            <div class="hero-right">
+                <div class="mini-stat">
+                    <div class="mini-label">Resume Skills</div>
+                    <div class="mini-value" id="summarySkills">—</div>
+                </div>
+                <div class="mini-stat">
+                    <div class="mini-label">Top Role</div>
+                    <div class="mini-value" id="summaryRole">—</div>
+                </div>
+                <div class="mini-stat">
+                    <div class="mini-label">Readiness</div>
+                    <div class="mini-value" id="summaryReadiness">—</div>
+                </div>
+                <div class="mini-stat">
+                    <div class="mini-label">Word Count</div>
+                    <div class="mini-value" id="summaryWords">—</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="analysisSection" class="hidden">
+            <div class="top-grid">
+                <div class="card panel">
+                    <div class="section-head">
+                        <h3>Extracted Skills</h3>
+                        <span class="section-tag">Step 1</span>
+                    </div>
+                    <div id="skillsBox">No data yet.</div>
+                </div>
+
+                <div class="card panel">
+                    <div class="section-head">
+                        <h3>Top Career Matches</h3>
+                        <span class="section-tag">Step 2</span>
+                    </div>
+                    <div id="rolesBox">No data yet.</div>
+                </div>
+            </div>
+
+            <div class="card plan-builder">
+                <div class="section-head">
+                    <h3>Build Your Plan</h3>
+                    <span class="section-tag">Step 3</span>
+                </div>
+
+                <div class="plan-controls">
+                    <div class="form-group">
+                        <label for="selectedRoleDropdown">Choose Target Role</label>
+                        <select id="selectedRoleDropdown"></select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timeline_months">Timeline</label>
+                        <select id="timeline_months">
+                            <option value="1">1 Month</option>
+                            <option value="2">2 Months</option>
+                            <option value="3" selected>3 Months</option>
+                            <option value="4">4 Months</option>
+                            <option value="6">6 Months</option>
+                            <option value="9">9 Months</option>
+                            <option value="12">12 Months</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="preferred_level">Learning Level</label>
+                        <select id="preferred_level">
+                            <option value="beginner" selected>Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group action-group">
+                        <label>&nbsp;</label>
+                        <button id="generatePlanBtn" class="primary-btn">Generate Plan</button>
+                    </div>
+                </div>
+
+                <div id="planStatus" class="status-box info">Choose a role and generate your roadmap.</div>
+            </div>
+
+            <div id="resultsSection" class="results-grid hidden">
+                <div class="card panel">
+                    <div class="section-head">
+                        <h3>Skill Gap Analysis</h3>
+                        <span class="section-tag">Step 4</span>
+                    </div>
+                    <div id="gapBox">No data yet.</div>
+                </div>
+
+                <div class="card panel">
+                    <div class="section-head">
+                        <h3>Roadmap</h3>
+                        <span class="section-tag">Step 5</span>
+                    </div>
+                    <div id="roadmapBox">No data yet.</div>
+                </div>
+
+                <div class="card panel">
+                    <div class="section-head">
+                        <h3>Skill-Based Resources</h3>
+                        <span class="section-tag">Step 6</span>
+                    </div>
+                    <div id="skillResourcesBox">No data yet.</div>
+                </div>
+
+                <div class="card panel">
+                    <div class="section-head">
+                        <h3>Role-Based Learning Plan</h3>
+                        <span class="section-tag">Step 7</span>
+                    </div>
+                    <div id="roleResourcesBox">No data yet.</div>
+                </div>
+
+                <div class="card panel">
+                    <div class="section-head">
+                        <h3>Recommended Companies</h3>
+                        <span class="section-tag">Step 8</span>
+                    </div>
+                    <div id="companiesBox">No data yet.</div>
+                </div>
+
+                <div class="card panel">
+                    <div class="section-head">
+                        <h3>Live Jobs</h3>
+                        <span class="section-tag">Step 9</span>
+                    </div>
+                    <div id="jobsBox">No data yet.</div>
+                </div>
+
+                <div class="card panel span-2">
+                    <div class="section-head">
+                        <h3>Resume Details</h3>
+                        <span class="section-tag">Advanced View</span>
+                    </div>
+
+                    <details class="details-box">
+                        <summary>Show Raw Resume Text</summary>
+                        <pre id="rawTextBox">No data yet.</pre>
+                    </details>
+
+                    <details class="details-box">
+                        <summary>Show Parsed Sections</summary>
+                        <pre id="sectionsBox">No data yet.</pre>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

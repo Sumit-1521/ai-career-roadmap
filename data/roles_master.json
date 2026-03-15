@@ -1,0 +1,185 @@
+{
+  "roles": {
+    "Data Scientist": {
+      "domain": "data",
+      "family": "data_ai",
+      "aliases": ["ML Scientist", "Applied Scientist", "Junior Data Scientist"]
+    },
+    "Data Analyst": {
+      "domain": "data",
+      "family": "analytics",
+      "aliases": ["Business Data Analyst", "Reporting Analyst", "Analytics Analyst"]
+    },
+    "ML Engineer": {
+      "domain": "technology",
+      "family": "data_ai",
+      "aliases": ["Machine Learning Engineer", "AI Engineer", "ML Developer"]
+    },
+    "Data Engineer": {
+      "domain": "technology",
+      "family": "data_ai",
+      "aliases": ["ETL Engineer", "Big Data Engineer", "Analytics Engineer"]
+    },
+    "BI Analyst": {
+      "domain": "data",
+      "family": "analytics",
+      "aliases": ["Business Intelligence Analyst", "BI Developer"]
+    },
+    "Research Analyst": {
+      "domain": "research",
+      "family": "research_analysis",
+      "aliases": ["Research Associate", "Research Executive"]
+    },
+
+    "Software Engineer": {
+      "domain": "technology",
+      "family": "software_development",
+      "aliases": ["Software Developer", "SDE", "Application Developer"]
+    },
+    "Backend Developer": {
+      "domain": "technology",
+      "family": "software_development",
+      "aliases": ["Backend Engineer", "Server-side Developer"]
+    },
+    "Frontend Developer": {
+      "domain": "technology",
+      "family": "software_development",
+      "aliases": ["Frontend Engineer", "UI Developer"]
+    },
+    "Full Stack Developer": {
+      "domain": "technology",
+      "family": "software_development",
+      "aliases": ["Fullstack Developer", "Full Stack Engineer"]
+    },
+    "Cloud Engineer": {
+      "domain": "technology",
+      "family": "cloud_devops",
+      "aliases": ["Cloud Developer", "Cloud Architect"]
+    },
+    "DevOps Engineer": {
+      "domain": "technology",
+      "family": "cloud_devops",
+      "aliases": ["Site Reliability Engineer", "SRE"]
+    },
+    "Cybersecurity Analyst": {
+      "domain": "technology",
+      "family": "security",
+      "aliases": ["Security Analyst", "SOC Analyst"]
+    },
+
+    "Financial Analyst": {
+      "domain": "finance",
+      "family": "finance_analysis",
+      "aliases": ["Finance Analyst", "Corporate Finance Analyst"]
+    },
+    "Investment Analyst": {
+      "domain": "finance",
+      "family": "investment",
+      "aliases": ["Equity Research Analyst", "Investment Research Analyst"]
+    },
+    "Risk Analyst": {
+      "domain": "finance",
+      "family": "risk_compliance",
+      "aliases": ["Risk Associate", "Risk Management Analyst"]
+    },
+    "Accountant": {
+      "domain": "finance",
+      "family": "accounting",
+      "aliases": ["Accounts Executive", "Accounting Analyst"]
+    },
+    "Business Finance Analyst": {
+      "domain": "finance",
+      "family": "finance_analysis",
+      "aliases": ["FP&A Analyst", "Planning Analyst"]
+    },
+
+    "Product Manager": {
+      "domain": "product",
+      "family": "product_management",
+      "aliases": ["Associate Product Manager", "APM", "Technical Product Manager"]
+    },
+    "Product Analyst": {
+      "domain": "product",
+      "family": "product_analytics",
+      "aliases": ["Growth Analyst", "Product Analytics Analyst"]
+    },
+    "Growth Product Manager": {
+      "domain": "product",
+      "family": "product_management",
+      "aliases": ["Growth PM", "Growth Product Lead"]
+    },
+
+    "UX Designer": {
+      "domain": "design",
+      "family": "ux_ui",
+      "aliases": ["UI/UX Designer", "Product Designer"]
+    },
+    "UI Designer": {
+      "domain": "design",
+      "family": "ux_ui",
+      "aliases": ["Visual Designer", "Interface Designer"]
+    },
+    "UX Researcher": {
+      "domain": "design",
+      "family": "ux_ui",
+      "aliases": ["User Researcher", "Design Researcher"]
+    },
+    "Graphic Designer": {
+      "domain": "design",
+      "family": "visual_design",
+      "aliases": ["Visual Designer", "Brand Designer"]
+    },
+
+    "Digital Marketing Specialist": {
+      "domain": "marketing",
+      "family": "digital_marketing",
+      "aliases": ["Marketing Specialist", "Growth Marketer"]
+    },
+    "SEO Specialist": {
+      "domain": "marketing",
+      "family": "digital_marketing",
+      "aliases": ["SEO Analyst", "Search Marketing Specialist"]
+    },
+    "Content Strategist": {
+      "domain": "marketing",
+      "family": "content_marketing",
+      "aliases": ["Content Marketer", "Content Marketing Specialist"]
+    },
+    "Marketing Analyst": {
+      "domain": "marketing",
+      "family": "marketing_analytics",
+      "aliases": ["Growth Analyst", "Performance Marketing Analyst"]
+    },
+    "Brand Manager": {
+      "domain": "marketing",
+      "family": "brand_marketing",
+      "aliases": ["Brand Strategist", "Brand Marketing Manager"]
+    },
+
+    "Business Analyst": {
+      "domain": "business",
+      "family": "business_analysis",
+      "aliases": ["Strategy Analyst", "Operations Analyst"]
+    },
+    "Management Consultant": {
+      "domain": "consulting",
+      "family": "management_consulting",
+      "aliases": ["Consultant", "Business Consultant"]
+    },
+    "Strategy Analyst": {
+      "domain": "consulting",
+      "family": "strategy_consulting",
+      "aliases": ["Corporate Strategy Analyst", "Strategy Consultant"]
+    },
+    "Operations Analyst": {
+      "domain": "operations",
+      "family": "operations_management",
+      "aliases": ["Operations Executive", "Process Analyst"]
+    },
+    "Project Manager": {
+      "domain": "operations",
+      "family": "operations_management",
+      "aliases": ["Program Manager", "Project Lead"]
+    }
+  }
+}

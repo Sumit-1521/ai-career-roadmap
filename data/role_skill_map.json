@@ -1,0 +1,220 @@
+{
+  "role_skill_map": {
+    "Data Scientist": {
+      "core_skills": ["python", "sql", "statistics", "machine learning"],
+      "secondary_skills": ["pandas", "data visualization", "scikit-learn", "numpy"],
+      "optional_skills": ["deep learning", "tensorflow", "natural language processing", "feature engineering"],
+      "keywords": ["classification", "regression", "model training", "prediction"]
+    },
+    "Data Analyst": {
+      "core_skills": ["sql", "excel", "statistics"],
+      "secondary_skills": ["python", "power bi", "data visualization", "exploratory data analysis"],
+      "optional_skills": ["tableau", "pandas", "data cleaning"],
+      "keywords": ["dashboard", "reporting", "kpi", "eda", "insights"]
+    },
+    "ML Engineer": {
+      "core_skills": ["python", "machine learning", "scikit-learn"],
+      "secondary_skills": ["tensorflow", "deep learning", "git", "model evaluation"],
+      "optional_skills": ["docker", "fastapi", "aws", "pytorch"],
+      "keywords": ["deployment", "training pipeline", "model serving", "inference"]
+    },
+    "Data Engineer": {
+      "core_skills": ["python", "sql", "database management"],
+      "secondary_skills": ["pandas", "mysql", "postgresql", "data preprocessing"],
+      "optional_skills": ["aws", "docker", "linux"],
+      "keywords": ["etl", "pipeline", "data warehouse", "data ingestion"]
+    },
+    "BI Analyst": {
+      "core_skills": ["sql", "power bi", "excel"],
+      "secondary_skills": ["data visualization", "tableau", "statistics"],
+      "optional_skills": ["python", "dashboarding"],
+      "keywords": ["dashboard", "business intelligence", "reporting", "kpi"]
+    },
+    "Research Analyst": {
+      "core_skills": ["research methodology", "statistics", "market research"],
+      "secondary_skills": ["excel", "data analysis", "literature review"],
+      "optional_skills": ["python", "sql", "experimental design"],
+      "keywords": ["research", "findings", "analysis", "survey"]
+    },
+
+    "Software Engineer": {
+      "core_skills": ["python", "java", "problem solving"],
+      "secondary_skills": ["git", "github", "sql"],
+      "optional_skills": ["docker", "linux", "aws"],
+      "keywords": ["development", "application", "software", "implementation"]
+    },
+    "Backend Developer": {
+      "core_skills": ["python", "sql", "flask"],
+      "secondary_skills": ["fastapi", "database management", "git"],
+      "optional_skills": ["docker", "aws", "linux"],
+      "keywords": ["api", "backend", "server", "database"]
+    },
+    "Frontend Developer": {
+      "core_skills": ["html", "css", "javascript"],
+      "secondary_skills": ["react", "figma", "ui design"],
+      "optional_skills": ["typescript", "user research"],
+      "keywords": ["frontend", "interface", "responsive", "ui"]
+    },
+    "Full Stack Developer": {
+      "core_skills": ["html", "css", "javascript"],
+      "secondary_skills": ["react", "python", "sql"],
+      "optional_skills": ["flask", "node.js", "git"],
+      "keywords": ["frontend", "backend", "application", "api"]
+    },
+    "Cloud Engineer": {
+      "core_skills": ["aws", "linux", "problem solving"],
+      "secondary_skills": ["docker", "python", "azure"],
+      "optional_skills": ["google cloud", "git"],
+      "keywords": ["cloud", "deployment", "infrastructure", "scalability"]
+    },
+    "DevOps Engineer": {
+      "core_skills": ["docker", "linux", "git"],
+      "secondary_skills": ["aws", "python", "project management"],
+      "optional_skills": ["azure", "google cloud"],
+      "keywords": ["ci/cd", "deployment", "automation", "monitoring"]
+    },
+    "Cybersecurity Analyst": {
+      "core_skills": ["risk analysis", "problem solving", "communication"],
+      "secondary_skills": ["linux", "python", "sql"],
+      "optional_skills": ["aws", "networking"],
+      "keywords": ["security", "threat", "incident", "vulnerability"]
+    },
+
+    "Financial Analyst": {
+      "core_skills": ["excel", "financial modeling", "accounting"],
+      "secondary_skills": ["statistics", "sql", "presentation", "financial analysis"],
+      "optional_skills": ["python", "valuation", "forecasting"],
+      "keywords": ["forecasting", "balance sheet", "cash flow", "finance"]
+    },
+    "Investment Analyst": {
+      "core_skills": ["financial modeling", "valuation", "excel"],
+      "secondary_skills": ["accounting", "market research", "financial analysis"],
+      "optional_skills": ["python", "statistics", "equity research"],
+      "keywords": ["equity research", "dcf", "portfolio", "investment"]
+    },
+    "Risk Analyst": {
+      "core_skills": ["risk analysis", "excel", "statistics"],
+      "secondary_skills": ["sql", "financial analysis", "accounting"],
+      "optional_skills": ["python", "forecasting"],
+      "keywords": ["risk", "compliance", "credit risk", "market risk"]
+    },
+    "Accountant": {
+      "core_skills": ["accounting", "excel", "communication"],
+      "secondary_skills": ["financial analysis", "budgeting"],
+      "optional_skills": ["sql", "presentation"],
+      "keywords": ["ledger", "accounts", "tax", "financial statements"]
+    },
+    "Business Finance Analyst": {
+      "core_skills": ["excel", "financial analysis", "forecasting"],
+      "secondary_skills": ["budgeting", "statistics", "presentation"],
+      "optional_skills": ["sql", "python"],
+      "keywords": ["planning", "revenue", "budget", "forecast"]
+    },
+
+    "Product Manager": {
+      "core_skills": ["product strategy", "roadmapping", "communication"],
+      "secondary_skills": ["user research", "analytics", "market research"],
+      "optional_skills": ["sql", "a/b testing", "figma"],
+      "keywords": ["feature prioritization", "stakeholder management", "product requirements", "roadmap"]
+    },
+    "Product Analyst": {
+      "core_skills": ["sql", "analytics", "a/b testing"],
+      "secondary_skills": ["excel", "statistics", "power bi"],
+      "optional_skills": ["python", "data visualization", "product analytics"],
+      "keywords": ["funnels", "experimentation", "product metrics", "retention"]
+    },
+    "Growth Product Manager": {
+      "core_skills": ["product strategy", "a/b testing", "analytics"],
+      "secondary_skills": ["sql", "market research", "communication"],
+      "optional_skills": ["power bi", "user research"],
+      "keywords": ["growth", "conversion", "activation", "retention"]
+    },
+
+    "UX Designer": {
+      "core_skills": ["figma", "wireframing", "prototyping"],
+      "secondary_skills": ["user research", "design systems", "ux design"],
+      "optional_skills": ["html", "css", "ui design"],
+      "keywords": ["journey map", "usability testing", "persona", "interaction"]
+    },
+    "UI Designer": {
+      "core_skills": ["figma", "ui design", "design systems"],
+      "secondary_skills": ["prototyping", "html", "css"],
+      "optional_skills": ["ux design", "illustrator", "adobe photoshop"],
+      "keywords": ["interface", "visual design", "layout", "responsive"]
+    },
+    "UX Researcher": {
+      "core_skills": ["user research", "communication", "market research"],
+      "secondary_skills": ["ux design", "presentation"],
+      "optional_skills": ["figma", "analytics"],
+      "keywords": ["interviews", "surveys", "usability", "persona"]
+    },
+    "Graphic Designer": {
+      "core_skills": ["illustrator", "adobe photoshop", "communication"],
+      "secondary_skills": ["figma", "branding"],
+      "optional_skills": ["ui design", "copywriting"],
+      "keywords": ["visual", "graphics", "branding", "creative"]
+    },
+
+    "Digital Marketing Specialist": {
+      "core_skills": ["seo", "content strategy", "social media marketing"],
+      "secondary_skills": ["google analytics", "marketing analytics"],
+      "optional_skills": ["a/b testing", "copywriting", "performance marketing"],
+      "keywords": ["campaign", "engagement", "conversion", "traffic"]
+    },
+    "SEO Specialist": {
+      "core_skills": ["seo", "google analytics", "content strategy"],
+      "secondary_skills": ["copywriting", "marketing analytics"],
+      "optional_skills": ["social media marketing", "a/b testing"],
+      "keywords": ["ranking", "search engine", "organic", "traffic"]
+    },
+    "Content Strategist": {
+      "core_skills": ["content strategy", "copywriting", "communication"],
+      "secondary_skills": ["seo", "branding", "market research"],
+      "optional_skills": ["social media marketing", "google analytics"],
+      "keywords": ["content", "storytelling", "editorial", "audience"]
+    },
+    "Marketing Analyst": {
+      "core_skills": ["marketing analytics", "excel", "google analytics"],
+      "secondary_skills": ["statistics", "a/b testing", "data visualization"],
+      "optional_skills": ["sql", "power bi", "python"],
+      "keywords": ["campaign performance", "conversion", "roi", "engagement"]
+    },
+    "Brand Manager": {
+      "core_skills": ["branding", "market research", "communication"],
+      "secondary_skills": ["content strategy", "presentation"],
+      "optional_skills": ["social media marketing", "copywriting"],
+      "keywords": ["brand", "positioning", "campaign", "consumer"]
+    },
+
+    "Business Analyst": {
+      "core_skills": ["excel", "market research", "communication"],
+      "secondary_skills": ["sql", "statistics", "presentation", "business analysis"],
+      "optional_skills": ["power bi", "analytics", "requirement gathering"],
+      "keywords": ["business requirements", "process analysis", "strategy", "stakeholder"]
+    },
+    "Management Consultant": {
+      "core_skills": ["communication", "presentation", "market research"],
+      "secondary_skills": ["excel", "business analysis", "problem solving"],
+      "optional_skills": ["financial analysis", "powerpoint"],
+      "keywords": ["client", "consulting", "strategy", "recommendation"]
+    },
+    "Strategy Analyst": {
+      "core_skills": ["market research", "business analysis", "communication"],
+      "secondary_skills": ["excel", "presentation", "financial analysis"],
+      "optional_skills": ["statistics", "sql"],
+      "keywords": ["strategy", "growth", "competitive analysis", "business model"]
+    },
+    "Operations Analyst": {
+      "core_skills": ["excel", "process improvement", "project management"],
+      "secondary_skills": ["communication", "data analysis", "operations"],
+      "optional_skills": ["sql", "power bi"],
+      "keywords": ["operations", "process", "efficiency", "workflow"]
+    },
+    "Project Manager": {
+      "core_skills": ["project management", "communication", "leadership"],
+      "secondary_skills": ["jira", "presentation", "stakeholder management"],
+      "optional_skills": ["excel", "business analysis"],
+      "keywords": ["timeline", "delivery", "milestone", "coordination"]
+    }
+  }
+}
